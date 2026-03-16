@@ -1,1 +1,5 @@
-
+            - name: kubectl via eksctl
+  # You may pin to the exact commit or the version.
+  # uses: statsig-io/kubectl-via-eksctl@f9f1e9d81e874a205dfcc197a51613fea274503b
+  uses: statsig-io/kubectl-via-eksctl@v1.18.2
+          
